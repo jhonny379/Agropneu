@@ -1,0 +1,65 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo bege -->
+  <rect width="300" height="200" fill="#f5e6d3"/>
+  
+  <!-- Estrutura superior da cabine (ROPS) -->
+  <rect x="90" y="50" width="60" height="8" fill="#2d5016" rx="4"/>
+  
+  <!-- Pilares da estrutura ROPS -->
+  <rect x="95" y="50" width="6" height="25" fill="#2d5016"/>
+  <rect x="115" y="50" width="6" height="25" fill="#2d5016"/>
+  <rect x="135" y="50" width="6" height="25" fill="#2d5016"/>
+  
+  <!-- Tubo de escape -->
+  <rect x="155" y="35" width="8" height="25" fill="#2d5016" rx="4"/>
+  <!-- Fumaça do escape -->
+  <path d="M 159 30 Q 165 25, 170 30 Q 175 20, 180 25" stroke="#666" stroke-width="2" fill="none" opacity="0.6"/>
+  
+  <!-- Corpo principal do trator -->
+  <rect x="90" y="75" width="120" height="35" fill="#2d5016" rx="5"/>
+  
+  <!-- Para-lama traseiro -->
+  <path d="M 85 85 Q 80 90, 85 110 Q 90 115, 95 110 L 95 85 Z" fill="#2d5016"/>
+  
+  <!-- Roda traseira (grande) -->
+  <circle cx="110" cy="125" r="30" fill="#4a3728"/>
+  <!-- Aro da roda traseira -->
+  <circle cx="110" cy="125" r="25" fill="#f5e6d3"/>
+  <circle cx="110" cy="125" r="20" fill="#4a3728"/>
+  <circle cx="110" cy="125" r="15" fill="#f5e6d3"/>
+  <circle cx="110" cy="125" r="8" fill="#4a3728"/>
+  
+  <!-- Sulcos do pneu traseiro -->
+  <path d="M 85 115 Q 90 110, 95 115" stroke="#2d2d2d" stroke-width="3" fill="none"/>
+  <path d="M 85 125 Q 90 120, 95 125" stroke="#2d2d2d" stroke-width="3" fill="none"/>
+  <path d="M 85 135 Q 90 130, 95 135" stroke="#2d2d2d" stroke-width="3" fill="none"/>
+  <path d="M 125 115 Q 130 110, 135 115" stroke="#2d2d2d" stroke-width="3" fill="none"/>
+  <path d="M 125 125 Q 130 120, 135 125" stroke="#2d2d2d" stroke-width="3" fill="none"/>
+  <path d="M 125 135 Q 130 130, 135 135" stroke="#2d2d2d" stroke-width="3" fill="none"/>
+  
+  <!-- Para-lama dianteiro -->
+  <path d="M 205 85 Q 210 90, 205 105 Q 200 110, 195 105 L 195 85 Z" fill="#2d5016"/>
+  
+  <!-- Roda dianteira (menor) -->
+  <circle cx="190" cy="125" r="22" fill="#4a3728"/>
+  <!-- Aro da roda dianteira -->
+  <circle cx="190" cy="125" r="18" fill="#f5e6d3"/>
+  <circle cx="190" cy="125" r="14" fill="#4a3728"/>
+  <circle cx="190" cy="125" r="10" fill="#f5e6d3"/>
+  <circle cx="190" cy="125" r="6" fill="#4a3728"/>
+  
+  <!-- Sulcos do pneu dianteiro -->
+  <path d="M 172 118 Q 175 115, 178 118" stroke="#2d2d2d" stroke-width="2" fill="none"/>
+  <path d="M 172 125 Q 175 122, 178 125" stroke="#2d2d2d" stroke-width="2" fill="none"/>
+  <path d="M 172 132 Q 175 129, 178 132" stroke="#2d2d2d" stroke-width="2" fill="none"/>
+  <path d="M 202 118 Q 205 115, 208 118" stroke="#2d2d2d" stroke-width="2" fill="none"/>
+  <path d="M 202 125 Q 205 122, 208 125" stroke="#2d2d2d" stroke-width="2" fill="none"/>
+  <path d="M 202 132 Q 205 129, 208 132" stroke="#2d2d2d" stroke-width="2" fill="none"/>
+  
+  <!-- Solo ondulado -->
+  <path d="M 0 155 Q 50 150, 100 155 T 200 155 T 300 155 L 300 175 Q 250 170, 200 175 T 100 175 T 0 175 Z" fill="#8b6914"/>
+  <path d="M 0 165 Q 75 160, 150 165 T 300 165 L 300 175 Q 225 170, 150 175 T 0 175 Z" fill="#a0751a"/>
+  
+  <!-- Texto AGROPNEU -->
+  <text x="150" y="195" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#4a3728">AGROPNEU</text>
+</svg>
